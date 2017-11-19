@@ -11,9 +11,9 @@ With tools:
 `sudo apt-get install `
 * [ROS QT Creator Plugin 4.4](https://ros-industrial.github.io/ros_qtc_plugin/_source/How-to-Install-Users.html) 
   
-Useful links:  
+## Useful links:  
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
 [ROS QT Integration](http://wiki.ros.org/IDEs#QtCreator)  
 [ROS QT Creator Plugin](https://ros-industrial.github.io/ros_qtc_plugin/)  
   
-For all unlisted questions, please contact @hevfreeman
+_For all unlisted questions, please contact @hevfreeman_
