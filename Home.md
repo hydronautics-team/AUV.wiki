@@ -1,12 +1,15 @@
-Welcome to the Hydronautics ROS wiki!
+# Welcome to the Hydronautics ROS wiki!
 
-We use:  
-Ubuntu 16.04 LTS  
-ROS Kinetic Kame LTS  
-  
-QT 5.9.2  
-QT Creator 4.4.1  
-ROS Qt Creator Plug-in 4.4  
+## We use:  
+* Ubuntu 16.04 LTS  
+With tools:  
+`sudo apt-get install build-essential`  
+* [QT 5.9.2](https://www1.qt.io/download-open-source/#section-2)  
+With QT Creator 4.4.1  
+* [ROS Kinetic Kame LTS](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
+With tools:  
+`sudo apt-get install `
+* [ROS QT Creator Plugin 4.4](https://ros-industrial.github.io/ros_qtc_plugin/_source/How-to-Install-Users.html) 
   
 Useful links:  
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
