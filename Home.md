@@ -9,7 +9,8 @@ With QT Creator 4.4.1
 * [ROS Kinetic Kame LTS](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
 With tools:  
 `sudo apt-get install `
-* [ROS QT Creator Plugin 4.4](https://ros-industrial.github.io/ros_qtc_plugin/_source/How-to-Install-Users.html) 
+* [ROS QT Creator Plugin 4.4](https://ros-industrial.github.io/ros_qtc_plugin/_source/How-to-Install-Users.html)  
+* [Gazebo 8.0.0](http://gazebosim.org/download)  
   
 ## Useful links:  
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
