@@ -1,2 +1,5 @@
-`rosrun image_view image_view image:=/camera/image_raw` - show image from camera "_camera_"  
-`sudo chmod o+w /dev/bus/usb/002/002` - enable camera access for OS  
+`rosrun image_view image_view image:=/camera/image_raw`  
+`rosrun image_view stereo_view stereo:=/my_stereo_cam image:=image_rect_color`  
+`sudo chmod o+w /dev/bus/usb/002/002`  
+`rosrun rqt_console rqt_console`  
+`rosrun rqt_logger_level rqt_logger_level`  
