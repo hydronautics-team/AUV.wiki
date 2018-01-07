@@ -14,6 +14,7 @@ With tools:
 * [opencv-2.4.13.4](https://gist.github.com/arthurbeggs/06df46af94af7f261513934e56103b30#file-install-opencv-2-4-13-4-in-ubuntu-sh-L24)  
   
 ## Useful links:  
+[Git Help](https://github.com/hidronautics/control/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BA%D0%B0-%D0%BF%D0%BE-git)  
 [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)  
 [ROS QT Integration](http://wiki.ros.org/IDEs#QtCreator)  
 [ROS QT Creator Plugin](https://ros-industrial.github.io/ros_qtc_plugin/)  
