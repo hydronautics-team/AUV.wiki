@@ -12,6 +12,8 @@ With tools:
 * [ROS QT Creator Plugin 4.4](https://ros-industrial.github.io/ros_qtc_plugin/_source/How-to-Install-Users.html)  
 * [Gazebo 8.0.0](http://gazebosim.org/download)  
 * [opencv-2.4.13.4](https://gist.github.com/arthurbeggs/06df46af94af7f261513934e56103b30#file-install-opencv-2-4-13-4-in-ubuntu-sh-L24)  
+* [tf2](http://wiki.ros.org/tf2)  
+* [urdf](http://wiki.ros.org/urdf)  
   
 ## Project Structure  
 [Diagram](https://drive.google.com/file/d/1aGqnPRDNuTrPhPJhsCTVvNKlyDlYs9Vt/view?usp=sharing)
