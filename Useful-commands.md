@@ -1,4 +1,4 @@
-`. ~/AUV/devel/setup.bash` - после исполнения команды ваш package будет виден в rospack  
+`. ~/AUV/devel/setup.bash` - после исполнения команды ваш package будет виден в rospack, но только в той консоли, в которой была исполнена команда!  
 `catkin_make`  
 `rospack depends1 auv_vision`  
 `rosrun image_view image_view image:=/camera/image_raw`  
