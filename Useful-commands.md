@@ -6,4 +6,5 @@
 `sudo chmod o+w /dev/bus/usb/002/002`  
 `rosrun rqt_console rqt_console`  
 `rosrun rqt_logger_level rqt_logger_level`  
+`rosrun rqt_graph rqt_graph`  
 `rviz`  
