@@ -6,4 +6,7 @@ Must read:
 RVIZ, Gazebo, urdf:  
 `roscd urdf_sim_tutorial`  
 `roslaunch urdf_sim_tutorial 13-diffdrive.launch`  
+  
+Запуск ноды "turtlesim_node" из пакета "turtlesim" с переименованием ноды в my_turtle:  
+`rosrun turtlesim turtlesim_node __name:=my_turtle`  
 
