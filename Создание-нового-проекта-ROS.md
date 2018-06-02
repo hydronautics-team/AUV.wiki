@@ -8,7 +8,7 @@
 ### [Создание Package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage):  
 `cd ~/catkin_ws/src`  
 `catkin_create_pkg my_pkg std_msgs rospy roscpp`  
-`. ~/ws/devel/setup.bash`  
+`. ~/catkin_ws/devel/setup.bash`  
 
 ### [Сборка Package](http://wiki.ros.org/ROS/Tutorials/BuildingPackages):  
 1. `source /opt/ros/kinetic/setup.bash`  
