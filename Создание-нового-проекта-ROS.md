@@ -11,8 +11,9 @@
 `. ~/catkin_ws/devel/setup.bash`  
 
 ### [Сборка Package](http://wiki.ros.org/ROS/Tutorials/BuildingPackages):  
-1. `source /opt/ros/kinetic/setup.bash`  
-2. In catkin worspace: `catkin_make`  
+`source /opt/ros/kinetic/setup.bash`  
+`cd ~/catkin_ws`  
+`catkin_make`  
 
 
 ### Создание ноды:  
