@@ -9,4 +9,6 @@ RVIZ, Gazebo, urdf:
   
 Запуск ноды "turtlesim_node" из пакета "turtlesim" с переименованием ноды в my_turtle:  
 `rosrun turtlesim turtlesim_node __name:=my_turtle`  
+Запуск ноды управления turtlesim-ом с клавиатуры:  
+`rosrun turtlesim turtle_teleop_key`
 
