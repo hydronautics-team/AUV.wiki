@@ -13,7 +13,7 @@ With tools:
 * [Gazebo 8.0.0](http://gazebosim.org/download)  
 * [(OUTDATED)opencv-2.4.13.4](https://gist.github.com/arthurbeggs/06df46af94af7f261513934e56103b30#file-install-opencv-2-4-13-4-in-ubuntu-sh-L24)  
 * [opencv3](https://gist.github.com/bikz05/a8aa07adf89cd5fb89fb)  
-[OpenCV2 for Jetson TX2](https://github.com/jetsonhacks/buildOpenCVTX2)  
+[OpenCV3 for Jetson TX2](https://github.com/jetsonhacks/buildOpenCVTX2)  
 * [tf2](http://wiki.ros.org/tf2) - Package For Robot Simulation  
 * [urdf](http://wiki.ros.org/urdf) - Language Describing AUV  
 * [hector_quadrotor](http://wiki.ros.org/hector_quadrotor) - URDF Motor Simulation  
