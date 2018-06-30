@@ -20,7 +20,7 @@
 В папке package-а:  
 `mkdir -p src`  
 Создать файл с программой ноды;  
-В Cmake добавить в конец:  
+В CMakeLists.txt package-а добавить где-то в конец:  
 `add_executable(talker src/talker.cpp)`  
 `target_link_libraries(talker ${catkin_LIBRARIES})`  
 `add_dependencies(talker beginner_tutorials_generate_messages_cpp)`  
