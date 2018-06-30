@@ -16,8 +16,15 @@
 `catkin_make`  
 
 
-### Создание ноды:  
-source /opt/ros/kinetic/setup.bash
+### [Создание ноды](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29):  
+В папке package-а:  
+`mkdir -p src`  
+Создать файл с программой ноды;  
+В Cmake добавить в конец:  
+`add_executable(talker src/talker.cpp)`  
+`target_link_libraries(talker ${catkin_LIBRARIES})`  
+`add_dependencies(talker beginner_tutorials_generate_messages_cpp)`  
+  
 # In a CMake project
 mkdir build  
 cd build  
