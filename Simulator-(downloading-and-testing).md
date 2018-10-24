@@ -29,7 +29,7 @@ After saving these changes, remember to source the .bashrc by either typing sour
 `catkin_make`  
 
 ## In case of errors try:  
-`git clone https://github.com/uuvsimulator/uuv_simulator`
+`git clone https://github.com/uuvsimulator/uuv_simulator`  
 `sudo apt-get dist-upgrade`  
 `sudo apt-get update`  
 `sudo apt-get upgrade` 
