@@ -1,4 +1,42 @@
-# Downloading and installing
+# ROV/AUV Simulator
+## Downloading and installing
+In our project we will use [UUV Simulator](https://github.com/uuvsimulator/uuv_simulator). This simulation package is a set of plugins for Gazebo for underwater robotics and ROS modules (look their [wiki](https://github.com/uuvsimulator/uuv_simulator/wiki) for requirements and dependencies)
+### Creating and configuring a workspace
+If you don't have the ROS workspace yet, you should run the following and then clone the uuv_simulator package in the ~/catkin_ws/src folder (as catkin_ws folder you can use any folder you want):
+`mkdir -p ~/catkin_ws/src`
+`cd ~/catkin_ws/src`
+`catkin_init_workspace`
+`wstool init`
+You can install the package wstool using sudo pip install wstool.
+
+Configure the environment variables by adding the following lines in ~/.bashrc (replace kinetic with indigo depending on the ROS version you are using).
+
+Note: If you install a version of Gazebo newer than 7.0, you might need to adjust gazebo-7.0 below. You can find out which version you are using by typing gazebo --version in your terminal.
+
+`source /usr/share/gazebo-7/setup.sh`
+`source /opt/ros/kinetic/setup.bash`
+`source $HOME/catkin_ws/devel/setup.bash`
+
+`export GAZEBO_PREFIX=$HOME/catkin_ws/install`
+`export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0:${GAZEBO_RESOURCE_PATH}`
+`export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0/models:${GAZEBO_MODEL_PATH}`
+`export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}`
+After saving these changes, remember to source the .bashrc by either typing source ~/.bashrc in your terminal or reopening the terminal. Finally, clone the UUV simulator package _in the folder ~/catkin_ws/src_ and build your workspace:
+`git clone https://github.com/freefloating-gazebo/freefloating_gazebo`
+`cd ~/catkin_ws`
+`catkin_make`
+
+##In case of errors try:  
+`git clone https://github.com/uuvsimulator/uuv_simulator`
+`sudo apt-get dist-upgrade`  
+`sudo apt-get update`  
+`sudo apt-get upgrade` 
+`sudo apt-get install ros-kinetic-control-toolbox`
+
+
+# Future plans
+Later we will use [UWsim](http://wiki.ros.org/uwsim) with [this](https://github.com/freefloating-gazebo/freefloating_gazebo) plugin or [UE4](https://www.unrealengine.com) with [UE plugin](https://github.com/code-iai/ROSIntegration) for rendering image from camera sensor. 
+## Downloading and installing UWsim+Gazebo simulator
 1. Create new directory for all files (e.g. Simulator) and src folder for all packages:  
 `mkdir -p ~/Simulator/src`
 2. Clone all source files from their repositories to src folder:  
@@ -41,9 +79,9 @@
 	`catkin_make_isolated --install`  
 	`catkin_make_isolated`
 
-7. `sourse devel_isolated/setup.bash`
+7. `source devel_isolated/setup.bash`
 
-# Testing
+## Testing
 1. `roscore`  
 
 2. Synchronize UWsim and Gazebo files (to do once)  
@@ -60,13 +98,18 @@
 	`rosrun freefloating_gazebo_demo freefloating_gazebo_demo`  
 
 
-# In case of errors
+## In case of errors
 Try:  
 	`sudo apt-get dist-upgrade`  
 	`sudo apt-get update`  
 	`sudo apt-get upgrade`  
+        `sudo apt-get install ros-kinetic-control-toolbox`
 
-# Structure  
+Copy files from freefloating_gazebo_demo/config to install_isolated folder
+
+Try rosrun freefloating_gazebo_demo freefloating_gazebo_demo after source devel/setup.bash
+
+## Structure  
 Simulator/        	 -- WORKSPACE  
 __src/                   -- SOURCE SPACE  
 ____CMakeLists.txt       -- 'Toplevel' CMake file, provided by catkin  
