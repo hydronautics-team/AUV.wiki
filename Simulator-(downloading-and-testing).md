@@ -1,32 +1,34 @@
 # ROV/AUV Simulator
 ## Downloading and installing
-In our project we will use [UUV Simulator](https://github.com/uuvsimulator/uuv_simulator). This simulation package is a set of plugins for Gazebo for underwater robotics and ROS modules (look their [wiki](https://github.com/uuvsimulator/uuv_simulator/wiki) for requirements and dependencies)
+In our project we will use [UUV Simulator](https://github.com/uuvsimulator/uuv_simulator). This simulation package is a set of plugins for Gazebo for underwater robotics and ROS modules (look their [wiki](https://github.com/uuvsimulator/uuv_simulator/wiki) for requirements and dependencies).
 ### Creating and configuring a workspace
-If you don't have the ROS workspace yet, you should run the following and then clone the uuv_simulator package in the ~/catkin_ws/src folder (as catkin_ws folder you can use any folder you want):
-`mkdir -p ~/catkin_ws/src`
-`cd ~/catkin_ws/src`
-`catkin_init_workspace`
-`wstool init`
-You can install the package wstool using sudo pip install wstool.
+If you don't have the ROS workspace yet, you should run the following and then clone the uuv_simulator package in the ~/catkin_ws/src folder (as catkin_ws folder you can use any folder you want):  
+  
+	mkdir -p ~/catkin_ws/src
+	cd ~/catkin_ws
+	catkin_make
+	cd ~/catkin_ws/src
+	wstool init
+You can install the package wstool using sudo pip install wstool.  
+  
+Configure the environment variables by adding the following lines in ~/.bashrc (replace kinetic with indigo depending on the ROS version you are using).  
+  
+Note: If you install a version of Gazebo newer than 7.0, you might need to adjust gazebo-7.0 below. You can find out which version you are using by typing gazebo --version in your terminal.  
+ 
+	source /usr/share/gazebo-7/setup.sh
+	source /opt/ros/kinetic/setup.bash
+	source $HOME/catkin_ws/devel/setup.bash
 
-Configure the environment variables by adding the following lines in ~/.bashrc (replace kinetic with indigo depending on the ROS version you are using).
+	export GAZEBO_PREFIX=$HOME/catkin_ws/install
+	export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0:${GAZEBO_RESOURCE_PATH}
+	export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0/models:${GAZEBO_MODEL_PATH}
+	export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}
+After saving these changes, remember to source the .bashrc by either typing source ~/.bashrc in your terminal or reopening the terminal. Finally, clone the UUV simulator package _in the folder ~/catkin_ws/src_ and build your workspace:  
+`git clone https://github.com/freefloating-gazebo/freefloating_gazebo`  
+`cd ~/catkin_ws`  
+`catkin_make`  
 
-Note: If you install a version of Gazebo newer than 7.0, you might need to adjust gazebo-7.0 below. You can find out which version you are using by typing gazebo --version in your terminal.
-
-`source /usr/share/gazebo-7/setup.sh`
-`source /opt/ros/kinetic/setup.bash`
-`source $HOME/catkin_ws/devel/setup.bash`
-
-`export GAZEBO_PREFIX=$HOME/catkin_ws/install`
-`export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0:${GAZEBO_RESOURCE_PATH}`
-`export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0/models:${GAZEBO_MODEL_PATH}`
-`export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}`
-After saving these changes, remember to source the .bashrc by either typing source ~/.bashrc in your terminal or reopening the terminal. Finally, clone the UUV simulator package _in the folder ~/catkin_ws/src_ and build your workspace:
-`git clone https://github.com/freefloating-gazebo/freefloating_gazebo`
-`cd ~/catkin_ws`
-`catkin_make`
-
-##In case of errors try:  
+## In case of errors try:  
 `git clone https://github.com/uuvsimulator/uuv_simulator`
 `sudo apt-get dist-upgrade`  
 `sudo apt-get update`  
