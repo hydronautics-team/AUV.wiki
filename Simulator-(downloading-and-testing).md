@@ -5,9 +5,8 @@ In our project we will use [UUV Simulator](https://github.com/uuvsimulator/uuv_s
 If you don't have the ROS workspace yet, you should run the following and then clone the uuv_simulator package in the ~/catkin_ws/src folder (as catkin_ws folder you can use any folder you want):  
   
 	mkdir -p ~/catkin_ws/src
-	cd ~/catkin_ws
-	catkin_make
 	cd ~/catkin_ws/src
+	catkin_init_workspace
 	wstool init
 You can install the package wstool using sudo pip install wstool.  
   
@@ -26,7 +25,7 @@ Note: If you install a version of Gazebo newer than 7.0, you might need to adjus
 After saving these changes, remember to source the .bashrc by either typing source ~/.bashrc in your terminal or reopening the terminal. Finally, clone the UUV simulator package _in the folder ~/catkin_ws/src_ and build your workspace:  
 `git clone https://github.com/freefloating-gazebo/freefloating_gazebo`  
 `cd ~/catkin_ws`  
-`catkin_make`  
+`catkin_make install`  
 
 ## In case of errors try:  
 `git clone https://github.com/uuvsimulator/uuv_simulator`  
