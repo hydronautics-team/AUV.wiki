@@ -23,12 +23,11 @@ Note: If you install a version of Gazebo newer than 7.0, you might need to adjus
 	export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0/models:${GAZEBO_MODEL_PATH}
 	export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}
 After saving these changes, remember to source the .bashrc by either typing source ~/.bashrc in your terminal or reopening the terminal. Finally, clone the UUV simulator package _in the folder ~/catkin_ws/src_ and build your workspace:  
-`git clone https://github.com/freefloating-gazebo/freefloating_gazebo`  
+`git clone https://github.com/uuvsimulator/uuv_simulator`  
 `cd ~/catkin_ws`  
 `catkin_make install`  
 
-## In case of errors try:  
-`git clone https://github.com/uuvsimulator/uuv_simulator`  
+## In case of errors try:    
 `sudo apt-get dist-upgrade`  
 `sudo apt-get update`  
 `sudo apt-get upgrade` 
