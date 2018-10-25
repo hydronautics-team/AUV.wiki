@@ -30,7 +30,7 @@ After saving these changes, remember to source the .bashrc by either typing sour
 ## In case of errors try:    
 `sudo apt-get dist-upgrade`  
 `sudo apt-get update`  
-`sudo apt-get upgrade` 
+`sudo apt-get upgrade`  
 `sudo apt-get install ros-kinetic-control-toolbox`
 
 
