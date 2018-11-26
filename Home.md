@@ -7,12 +7,11 @@ With tools:
 * [QT 5.9.2](https://www1.qt.io/download-open-source/#section-2)  
 With QT Creator 4.4.1  
 * [ROS Kinetic Kame LTS](http://wiki.ros.org/kinetic/Installation/Ubuntu)  
-With tools:  
-`sudo apt-get install `
+With additional packages:  
+`sudo apt-get install ros-kinetic-rosbridge-server ros-kinetic-web-video-server ros-kinetic-image-view ros-kinetic-actionlib ros-kinetic-smach`
 * [ROS QT Creator Plugin 4.4](https://ros-industrial.github.io/ros_qtc_plugin/_source/How-to-Install-Users.html)  
-* [Gazebo 8.0.0](http://gazebosim.org/download)  
-* [(OUTDATED)opencv-2.4.13.4](https://gist.github.com/arthurbeggs/06df46af94af7f261513934e56103b30#file-install-opencv-2-4-13-4-in-ubuntu-sh-L24)  
-* [opencv3](https://gist.github.com/bikz05/a8aa07adf89cd5fb89fb)  
+* [Gazebo 8.0.0](http://gazebosim.org/download) 
+* (Temporary optional) [opencv3](https://gist.github.com/bikz05/a8aa07adf89cd5fb89fb)  
 [OpenCV3 for Jetson TX2](https://github.com/jetsonhacks/buildOpenCVTX2)  
 * [tf2](http://wiki.ros.org/tf2) - Package For Robot Simulation  
 * [urdf](http://wiki.ros.org/urdf) - Language Describing AUV  
