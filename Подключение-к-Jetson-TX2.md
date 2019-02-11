@@ -6,5 +6,7 @@ ssh nvidia@tegra-ubuntu
 В этой команде используются имя пользователя и имя хоста на Jetson по умолчанию.
 \
 Можно пойти более сложным путём, получив список доступных IP-адресов с помощью утилиты nmap:
-`IPS_UP=$(nmap -nsP 192.168.0.0/24 2>/dev/null -oG - | grep "Up$" | awk '{printf "%s ", $2}')`  
-`echo $IPS_UP`
+```
+IPS_UP=$(nmap -nsP 192.168.0.0/24 2>/dev/null -oG - | grep "Up$" | awk '{printf "%s ", $2}')
+echo $IPS_UP
+```
