@@ -38,7 +38,7 @@ dtc -I dtb -O dts -o tegra186-quill-p3310-1000-a00-00-base.dts tegra186-quill-p3
 ```
 dtc -O dtb -o tegra186-quill-p3310-1000-a00-00-base.dtb tegra186-quill-p3310-1000-a00-00-base.dts
 ```
-\
+
 # Настройка Jetson после установки ОС
 
 ## 1. Настройка статического IP-адреса для подключения по Ethernet
