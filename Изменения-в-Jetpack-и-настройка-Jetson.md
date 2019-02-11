@@ -28,12 +28,12 @@ debug.uart_instance = 2;
 ```
 По сути, здесь перекидываются отладочные сообщения с UART0 на UART2. Можно попробовать просто их отключить, установив ```debug.enable_log = 0;```\
 \
-**Шаг 3.** Необходимо изменить файл _<install_dir>/64_TX2/Linux_for_Tegra/kernel/dtb/tegra186-quill-p3310-1000-a00-00-base.dtb_.\ Поскольку .dtb-файлы - бинарные, то необходимо сначала его декомпилировать - преобразовать в текстовый .dts-файл: \
+**Шаг 3.** Необходимо изменить файл _<install_dir>/64_TX2/Linux_for_Tegra/kernel/dtb/tegra186-quill-p3310-1000-a00-00-base.dtb_.\ Поскольку .dtb-файлы - бинарные, то необходимо сначала его декомпилировать - преобразовать в текстовый .dts-файл:
 ```
 dtc -I dtb -O dts -o tegra186-quill-p3310-1000-a00-00-base.dts tegra186-quill-p3310-1000-a00-00-base.dtb
 ```
 В полученном файле _tegra186-quill-p3310-1000-a00-00-base.dts_ необходимо внести изменения, описанные в [сообщении на форуме](https://devtalk.nvidia.com/default/topic/1025894/jetson-tx2/uart1-acts-as-default-debug-port-on-tx2-r28-1/post/5220368/#5220368).\
-После внесения изменений нужно скомпилировать .dts-файл в .dtb-файл:\
+После внесения изменений нужно скомпилировать .dts-файл в .dtb-файл:
 ```
 dtc -O dtb -o tegra186-quill-p3310-1000-a00-00-base.dtb tegra186-quill-p3310-1000-a00-00-base.dts
 ```
