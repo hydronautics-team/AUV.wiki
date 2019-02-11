@@ -14,7 +14,7 @@
 на строку\
 ```CMDLINE_ADD="console=tty0 OS=l4t fbcon=map:0 net.ifnames=0";```\
 \
-**Шаг 2.** В файле _<install_dir>/64_TX2/Linux_for_Tegra/bootloader/tegra186-mb1-bct-misc-si-l4t.cfg_  заменить блок\
+**Шаг 2.** В файле _<install_dir>/64_TX2/Linux_for_Tegra/bootloader/tegra186-mb1-bct-misc-si-l4t.cfg_  заменить блок
 ```
 ##### debug variables #####
 debug.enable_log = 1;
@@ -28,7 +28,7 @@ debug.uart_instance = 2;
 ```
 По сути, здесь перекидываются отладочные сообщения с UART0 на UART2. Можно попробовать просто их отключить, установив ```debug.enable_log = 0;```\
 \
-**Шаг 3.** Необходимо изменить файл _<install_dir>/64_TX2/Linux_for_Tegra/kernel/dtb/tegra186-quill-p3310-1000-a00-00-base.dtb_\ Поскольку .dtb-файлы - бинарные, то необходимо сначала его декомпилировать - преобразовать в текстовый .dts-файл:
+**Шаг 3.** Необходимо изменить файл _<install_dir>/64_TX2/Linux_for_Tegra/kernel/dtb/tegra186-quill-p3310-1000-a00-00-base.dtb_ \Поскольку .dtb-файлы - бинарные, то необходимо сначала его декомпилировать - преобразовать в текстовый .dts-файл:
 ```
 dtc -I dtb -O dts -o tegra186-quill-p3310-1000-a00-00-base.dts tegra186-quill-p3310-1000-a00-00-base.dtb
 ```
