@@ -10,3 +10,12 @@ ssh nvidia@tegra-ubuntu
 IPS_UP=$(nmap -nsP 192.168.0.0/24 2>/dev/null -oG - | grep "Up$" | awk '{printf "%s ", $2}')
 echo $IPS_UP
 ```
+### Подключение с помощью прямого Ethernet-соединения
+В самом простом варианте, подключиться к Jetson по прямому Ethernet-соединению (т.е. соединив непосредственно Jetson и локальный компьютер кабелем) можно, настроив статические IP-адреса на сетевых интерфейсах Jetson и локального компьютера. Настройка на Jetson описана [здесь](https://github.com/hidronautics/AUV/wiki/%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-Jetpack-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-Jetson-TX2#1-%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-ip-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0-%D0%B4%D0%BB%D1%8F-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE-ethernet). Для настройки на локальном компьютере необходимо добавить в файл _/etc/network/interfaces_ следующую конфигурацию:
+```
+auto enx503eaab6d75c
+iface enx503eaab6d75c inet static
+address 10.0.0.2
+netmask 255.255.255.0
+```
+_enx503eaab6d75c_ - это имя сетевого интерфейса, соответствующего "боевому" адаптеру USB-Ethernet, используемому для связи с аппаратом. Настраивать такую конфигурацию для других интерфейсов, особенно eth0, не рекомендуется.
