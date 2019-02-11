@@ -51,6 +51,8 @@ address 10.0.0.1
 netmask 255.255.255.0
 gateway 10.0.0.1
 ```
+Чтобы изменения вступили в силу, можно перезагрузить Jetson.
+\
 Инструкцию по подключению к Ethernet можно посмотреть [здесь](https://github.com/hidronautics/AUV/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA-Jetson-TX2).
 
 ## 2. Установка используемого ПО
