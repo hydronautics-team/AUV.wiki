@@ -33,7 +33,7 @@ debug.uart_instance = 2;
 ```
 dtc -I dtb -O dts -o tegra186-quill-p3310-1000-a00-00-base.dts tegra186-quill-p3310-1000-a00-00-base.dtb
 ```
-В полученном файле _tegra186-quill-p3310-1000-a00-00-base.dts_ необходимо внести изменения, описанные в пункте 2 в [сообщении на форуме](https://devtalk.nvidia.com/default/topic/1025894/jetson-tx2/uart1-acts-as-default-debug-port-on-tx2-r28-1/post/5220368/#5220368).\
+В полученном файле _tegra186-quill-p3310-1000-a00-00-base.dts_ необходимо внести изменения, описанные в пункте 2 [сообщения на форуме](https://devtalk.nvidia.com/default/topic/1025894/jetson-tx2/uart1-acts-as-default-debug-port-on-tx2-r28-1/post/5220368/#5220368).\
 После внесения изменений нужно скомпилировать .dts-файл в .dtb-файл:
 ```
 dtc -O dtb -o tegra186-quill-p3310-1000-a00-00-base.dtb tegra186-quill-p3310-1000-a00-00-base.dts
