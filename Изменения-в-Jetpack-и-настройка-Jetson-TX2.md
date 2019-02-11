@@ -38,5 +38,32 @@ dtc -I dtb -O dts -o tegra186-quill-p3310-1000-a00-00-base.dts tegra186-quill-p3
 ```
 dtc -O dtb -o tegra186-quill-p3310-1000-a00-00-base.dtb tegra186-quill-p3310-1000-a00-00-base.dts
 ```
-
+\
 # Настройка Jetson после установки ОС
+
+## 1. Настройка статического IP-адреса для подключения по Ethernet
+
+Для самого простого варианта подключения по Ethernet необходимо настроить статический IP-адрес на интерфейсе _eth0_. Для этого необходимо добавить в файл _/etc/network/interfaces_ следующую конфигурацию:
+```
+auto eth0
+iface eth0 inet static
+address 10.0.0.1
+netmask 255.255.255.0
+gateway 10.0.0.1
+```
+Инструкцию по подключению к Ethernet можно посмотреть [здесь](https://github.com/hidronautics/AUV/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA-Jetson-TX2).
+
+## 2. Установка используемого ПО
+
+Необходимо в первую очередь установить ROS Kinetic по [инструкции с официального сайта](http://wiki.ros.org/kinetic/Installation/Ubuntu). Если во время установки apt будет ругаться, что какие-либо пакеты не найдены в репозиториях, можно попробовать добавить в систему репозитории universe, multiverse и restricted:
+```
+sudo apt-add-repository universe
+sudo apt-add-repository multiverse
+sudo apt-add-repository restricted
+sudo apt-get update
+```
+\
+У нас также используется сервер nginx:
+```
+sudo apt-get install nginx-extras
+```
