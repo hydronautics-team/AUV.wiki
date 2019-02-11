@@ -7,4 +7,9 @@
 
 ## 2. Отключение serial console на UART0
 Инструкция основана на [документации от Connect Tech](http://connecttech.com/resource-center/kdb347-reassigning-disable-serial-debug-connect-tech-tx1-carriers/) и [сообщении с топика на форуме Nvidia Jetson](https://devtalk.nvidia.com/default/topic/1025894/jetson-tx2/uart1-acts-as-default-debug-port-on-tx2-r28-1/post/5220368/#5220368).\
-Отключение serial console UART0 необходимо, т.к. в аппарате для связи между Jetson и STM32 используются именно выводы UART0 на плате-носителе.
+Отключение serial console UART0 необходимо, т.к. в аппарате для связи между Jetson и STM32 используются именно выводы UART0 на плате-носителе.\
+\
+**Шаг 1.** В файле _<install_dir>/64_TX2/Linux_for_Tegra/cti.conf.common_ (_install_dir_ - директория установки Jetpack на локальной машине) заменить строку\
+```CMDLINE_ADD="console=ttyS0,115200n8 console=tty0 OS=l4t fbcon=map:0 net.ifnames=0";```
+на строку\
+```CMDLINE_ADD="console=tty0 OS=l4t fbcon=map:0 net.ifnames=0";```
