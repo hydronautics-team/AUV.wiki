@@ -56,7 +56,7 @@ gateway 10.0.0.1
 ## 2. Установка используемого ПО
 
 Необходимо в первую очередь установить ROS Kinetic по [инструкции с официального сайта](http://wiki.ros.org/kinetic/Installation/Ubuntu). Если во время установки apt будет ругаться, что какие-либо пакеты не найдены в репозиториях, можно попробовать добавить в систему репозитории universe, multiverse и restricted:
-```
+```bash
 sudo apt-add-repository universe
 sudo apt-add-repository multiverse
 sudo apt-add-repository restricted
@@ -64,6 +64,6 @@ sudo apt-get update
 ```
 \
 У нас также используется сервер nginx:
-```
+```bash
 sudo apt-get install nginx-extras
 ```
