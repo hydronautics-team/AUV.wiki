@@ -1,6 +1,10 @@
-We're using SSH for remote connection.  
-To connect to ROV simply type in BASH:  
-`ssh -X user@192.168.x.x`  
-Чтобы получить список доступных IP адресов, можно просканировать сеть с помощью утилиты nmap командой:  
+### Подключение по Wi-Fi
+Если локальный компьютер и Jetson находятся в одной сети Wi-Fi, то можно подключится к Jetson по ssh, используя имя хоста (hostname):
+``bash
+ssh nvidia@tegra-ubuntu
+```
+В этой команде используются имя пользователя и имя хоста на Jetson по умолчанию.
+\
+Можно пойти более сложным путём, получив список доступных IP-адресов с помощью утилиты nmap:
 `IPS_UP=$(nmap -nsP 192.168.0.0/24 2>/dev/null -oG - | grep "Up$" | awk '{printf "%s ", $2}')`  
 `echo $IPS_UP`
