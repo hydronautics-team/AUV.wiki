@@ -12,7 +12,7 @@
 **Шаг 1.** В файле _<install_dir>/64_TX2/Linux_for_Tegra/cti.conf.common_ (_install_dir_ - директория установки Jetpack на локальной машине) заменить строку\
 ```CMDLINE_ADD="console=ttyS0,115200n8 console=tty0 OS=l4t fbcon=map:0 net.ifnames=0";```
 на строку\
-```CMDLINE_ADD="console=tty0 OS=l4t fbcon=map:0 net.ifnames=0";```\
+```CMDLINE_ADD="console=ttyS2,115200n8 console=tty1 OS=l4t fbcon=map:0 net.ifnames=0";```\
 \
 **Шаг 2.** В файле _<install_dir>/64_TX2/Linux_for_Tegra/bootloader/tegra186-mb1-bct-misc-si-l4t.cfg_  заменить блок
 ```
